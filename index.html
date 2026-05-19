@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shapely Demo Clone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">Shapely Demo</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#blog">Blog</a>
+        <a href="#portfolio">Portfolio</a>
+        <div class="dropdown">
+          <button class="drop-btn">About The Tests <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="dropdown-menu">
+            <a href="#seo">Page Image Alignment</a>
+            <a href="#markup">Page Markup And Formatting</a>
+            <a href="#parallax">Clearing Floats</a>
+            <a href="#testimonials">Page with comments</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="drop-btn">Level 1 <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="dropdown-menu">
+            <a href="#">Level 2</a>
+            <a href="#">Level 2a</a>
+            <a href="#">Level 2b</a>
+          </div>
+        </div>
+        <a href="#shop">Shop</a>
+        <button class="search-btn" id="searchBtn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel">
+    <input type="text" placeholder="Site Search" />
+    <button id="closeSearch"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <h1>We Change Everything WordPress</h1>
+        <p>This is the only WordPress theme you will ever want to use.</p>
+        <div class="hero-actions">
+          <a href="#seo" class="btn btn-outline">Read More</a>
+          <a href="#download" class="btn btn-primary">Download Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature section-padding" id="seo">
+      <div class="container feature-grid">
+        <div class="feature-img reveal">
+          <img src="https://colorlibhub.com/wp-content/uploads/sites/59/2016/03/macbook-preview-flexible.png" alt="SEO Friendly preview">
+        </div>
+        <div class="feature-text reveal">
+          <h2>SEO Friendly</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam pulvinar luctus sem, eget porta orci. Maecenas molestie dui id diam feugiat, eu tincidunt mauris aliquam.</p>
+          <a href="#portfolio" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature feature-gray section-padding" id="markup">
+      <div class="container feature-grid feature-reverse">
+        <div class="feature-text reveal">
+          <h2>Portfolio Section</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam pulvinar luctus sem, eget porta orci. Maecenas molestie dui id diam feugiat, eu tincidunt mauris aliquam.</p>
+          <a href="#portfolio" class="btn btn-primary">See It In Action</a>
+        </div>
+        <div class="feature-img reveal">
+          <img src="https://colorlibhub.com/wp-content/uploads/sites/59/2016/03/flexible-portfolio.png" alt="Portfolio preview">
+        </div>
+      </div>
+    </section>
+
+    <section class="parallax-small" id="parallax">
+      <div class="parallax-overlay"></div>
+      <div class="container parallax-content reveal">
+        <h2>Small Parallax Section</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus imperdiet rhoncus porta. Ut quis sem quis purus lobortis dictum.</p>
+        <a href="#clients" class="btn btn-outline">More Info</a>
+      </div>
+    </section>
+
+    <section class="feature section-padding" id="blog">
+      <div class="container feature-grid feature-reverse">
+        <div class="feature-text reveal">
+          <h2>Limitless Options</h2>
+          <p>Phasellus sed nisi ac dui interdum semper. Etiam consequat fermentum sollicitudin. Fusce vulputate porta faucibus. Vivamus nulla tellus, accumsan non efficitur id.</p>
+          <a href="#download" class="btn btn-primary">Download Now</a>
+        </div>
+        <div class="feature-img reveal">
+          <img src="https://images.unsplash.com/photo-1440557653082-e8e186733eeb?auto=format&fit=crop&w=900&q=80" alt="Limitless options image">
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="portfolio">
+      <div class="section-title reveal">
+        <h2>Our Latest Projects</h2>
+        <p>Here is our latest projects. You'll love them!</p>
+      </div>
+
+      <div class="project-grid">
+        <button class="project-card" data-title="Project #15" data-img="https://images.unsplash.com/photo-1443527216320-7e744084f5a7?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1443527216320-7e744084f5a7?auto=format&fit=crop&w=700&q=80" alt="Project #15">
+          <span>Project #15</span>
+        </button>
+        <button class="project-card" data-title="Project #14" data-img="https://images.unsplash.com/photo-1443890484047-5eaa67d1d630?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1443890484047-5eaa67d1d630?auto=format&fit=crop&w=700&q=80" alt="Project #14">
+          <span>Project #14</span>
+        </button>
+        <button class="project-card" data-title="Project #13" data-img="https://images.unsplash.com/photo-1443926886562-c91054221a5c?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1443926886562-c91054221a5c?auto=format&fit=crop&w=700&q=80" alt="Project #13">
+          <span>Project #13</span>
+        </button>
+        <button class="project-card" data-title="Project #12" data-img="https://images.unsplash.com/photo-1444760134166-9b8f7d0fc038?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1444760134166-9b8f7d0fc038?auto=format&fit=crop&w=700&q=80" alt="Project #12">
+          <span>Project #12</span>
+        </button>
+        <button class="project-card" data-title="Project #11" data-img="https://images.unsplash.com/photo-1444858345149-8ff40887589b?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1444858345149-8ff40887589b?auto=format&fit=crop&w=700&q=80" alt="Project #11">
+          <span>Project #11</span>
+        </button>
+        <button class="project-card" data-title="Project #10" data-img="https://images.unsplash.com/photo-1445295029071-5151176738d0?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1445295029071-5151176738d0?auto=format&fit=crop&w=700&q=80" alt="Project #10">
+          <span>Project #10</span>
+        </button>
+        <button class="project-card" data-title="Project #9" data-img="https://images.unsplash.com/photo-1445299370299-fba06c02df22?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1445299370299-fba06c02df22?auto=format&fit=crop&w=700&q=80" alt="Project #9">
+          <span>Project #9</span>
+        </button>
+        <button class="project-card" data-title="Project #8" data-img="https://images.unsplash.com/photo-1447687643809-e05fd462f350?auto=format&fit=crop&w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1447687643809-e05fd462f350?auto=format&fit=crop&w=700&q=80" alt="Project #8">
+          <span>Project #8</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials-overlay"></div>
+      <div class="container testimonials-inner reveal">
+        <h2>What Our Customers Say</h2>
+
+        <div class="slider" id="testimonialSlider">
+          <article class="slide active">
+            <p>Integer ut rutrum nulla, sit amet fringilla nisi. Nam nisl velit, vehicula at nibh sed, porttitor sollicitudin ante. Sed justo augue, vestibulum ut efficitur vitae.</p>
+            <img src="https://colorlibhub.com/shapely/wp-content/uploads/sites/59/2016/03/mike-muller-150x150.jpg" alt="John Doe">
+            <h4>John Doe</h4>
+          </article>
+          <article class="slide">
+            <p>Nunc sit amet lobortis nulla. Nunc ullamcorper, mi id luctus dictum, augue tortor dictum ipsum, nec congue arcu lorem in nisl. Duis neque lacus.</p>
+            <img src="https://colorlibhub.com/shapely/wp-content/uploads/sites/59/2016/03/Aigars-Silkalns-150x150.jpg" alt="Aigars Silkalns">
+            <h4>Aigars Silkalns</h4>
+          </article>
+        </div>
+
+        <div class="slider-dots" id="sliderDots">
+          <button class="active" aria-label="Slide 1"></button>
+          <button aria-label="Slide 2"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="clients section-padding" id="clients">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Our Main Clients</h2>
+        </div>
+        <div class="client-row reveal">
+          <i class="fa-brands fa-html5"></i>
+          <i class="fa-brands fa-css3-alt"></i>
+          <i class="fa-brands fa-js"></i>
+          <i class="fa-brands fa-wordpress"></i>
+          <i class="fa-brands fa-github"></i>
+          <i class="fa-brands fa-sass"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="download">
+      <div class="container cta-inner reveal">
+        <h2>Do you like this awesome WordPress theme?</h2>
+        <a href="https://wordpress.org/themes/shapely/" class="btn btn-primary" target="_blank" rel="noreferrer">Download Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="shop">
+    <div class="container footer-inner">
+      <p>Theme by <a href="https://colorlib.com/" target="_blank" rel="noreferrer">Colorlib</a> Powered by <a href="https://wordpress.org/" target="_blank" rel="noreferrer">WordPress</a></p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal">
+    <button class="modal-close" id="modalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-box">
+      <img id="modalImg" src="" alt="Project preview">
+      <h3 id="modalTitle"></h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
